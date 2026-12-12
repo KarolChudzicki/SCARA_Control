@@ -1,6 +1,7 @@
 import QtQuick
 import QtQuick.Controls
 import QtQuick.Layouts
+import QtQuick.Window
 
 ApplicationWindow {
     id: window
@@ -8,6 +9,7 @@ ApplicationWindow {
     visible: true
     width: 1280
     height: 720
+    visibility: Window.FullScreen
     title: "SCARA Control"
     color: theme.background
 
